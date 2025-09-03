@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+
+# MATLAB temporary files
+*.asv
+*.m~
+
+# Large MATLAB data files
+*.mat
+
+# Results and plots (regenerate locally)
+results/
